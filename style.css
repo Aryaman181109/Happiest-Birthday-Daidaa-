@@ -1,0 +1,128 @@
+body {
+  margin: 0;
+  background: linear-gradient(135deg, #fff2d6, #ffe4ba);
+  font-family: 'Segoe UI', sans-serif;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+/* Title Glow */
+.glow {
+  font-size: 48px;
+  color: #b05f00;
+  text-shadow: 0 0 15px #ffbd59;
+  animation: glowPulse 2s infinite alternate;
+}
+
+@keyframes glowPulse {
+  from { text-shadow: 0 0 5px #ffbd59; }
+  to { text-shadow: 0 0 25px #ff9900; }
+}
+
+.subtitle {
+  font-size: 20px;
+  color: #7a5a28;
+  margin-top: -10px;
+}
+
+/* Button Styles */
+.btn-big {
+  padding: 14px 32px;
+  font-size: 20px;
+  border-radius: 12px;
+  background: #ff9d00;
+  color: white;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-big:hover {
+  transform: scale(1.05);
+  background: #e48a00;
+}
+
+.btn-small {
+  padding: 10px 20px;
+  background: #ff9d00;
+  border: none;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* Modal */
+.modal {
+  position: fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:rgba(0,0,0,0.6);
+  visibility:hidden;
+}
+
+.modal-content {
+  background:white;
+  padding:25px;
+  border-radius:15px;
+  width: 85%;
+  max-width: 350px;
+}
+
+/* Secret message */
+.secret-box {
+  width: 90%;
+  max-width: 700px;
+  margin: 40px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  text-align: left;
+  animation: fadeIn 1s ease-in-out;
+}
+
+.msg-title {
+  color: #b05f00;
+  font-size: 28px;
+}
+
+.msg-text {
+  color: #5d4a32;
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hidden {
+  display: none;
+}
+
+/* Balloons */
+.balloon {
+  position: absolute;
+  width: 40px;
+  height: 55px;
+  background: #ffb300;
+  border-radius: 50% 50% 45% 45%;
+  animation: float 6s infinite ease-in-out;
+  opacity: 0.7;
+}
+
+.b1 { left: 10%; animation-delay: 0s; }
+.b2 { left: 30%; animation-delay: 1s; background:#ff6b6b; }
+b3 { left: 60%; animation-delay: 2s; background:#8ac926; }
+.b4 { left: 80%; animation-delay: 3s; background:#1982c4; }
+
+@keyframes float {
+  from { top: 110%; }
+  to { top: -20%; }
+}
